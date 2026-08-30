@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base application theme. Jetpack Compose paints all of the actual UI with Material 3,
+        so this XML theme only needs to give us a no-action-bar window that follows the
+        system day/night setting. Using a platform theme avoids pulling in the extra
+        Material Components (View) library.
+    -->
+    <style name="Theme.CallBlocker" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
