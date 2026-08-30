@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Controls Android auto-backup (API < 31). The Room database is included so a user's
+   block list survives a device migration.
+-->
+<full-backup-content>
+    <include domain="database" path="call_blocker.db" />
+    <include domain="sharedpref" path="settings.preferences_pb" />
+</full-backup-content>

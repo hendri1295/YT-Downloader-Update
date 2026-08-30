@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Call Blocker</string>
+
+    <string name="channel_blocked_calls">Blocked calls</string>
+    <string name="channel_blocked_calls_desc">Notifications shown when an incoming call is blocked</string>
+
+    <string name="notif_blocked_title">Call blocked</string>
+    <!-- %1$s = number, %2$s = reason -->
+    <string name="notif_blocked_text">%1$s was blocked (%2$s)</string>
+
+    <string name="unknown_caller">Unknown caller</string>
+</resources>
